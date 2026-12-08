@@ -16,8 +16,9 @@ Full-Stack Web & Mobile Developer based in Morocco. I build web apps, mobile app
 - **[Griddle](https://github.com/zsimo99/Griddle)**: restaurant website with an AI menu assistant and admin panel (Next.js, Neon, OpenRouter)
 
 ## 💼 Experience
+- Full-Stack Engineer @ Tython
 - Full-Stack Engineer @ Sisal (2024–2025)
-- Built a multi-tenant SaaS on Payload CMS @ Tython
+
 
 ## 📫 Contact
 [Upwork](https://www.upwork.com/freelancers/~01207a869afcfb3c81) · [Portfolio](https://zmohamed-portfolio.vercel.app)
