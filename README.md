@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mohamed Zoraa 👋
 
-<!--
-**zsimo99/zsimo99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Web & Mobile Developer based in Morocco. I build web apps, mobile apps, AI agents and automation.
 
-Here are some ideas to get you started:
+🌐 Portfolio: [zmohamed-portfolio.vercel.app](https://zmohamed-portfolio.vercel.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech stack
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS  
+**Backend:** Node.js, Express, NestJS, Payload CMS  
+**Databases:** PostgreSQL, MongoDB, Prisma, TypeORM  
+**Tools:** Docker, Git, Vercel
+
+## 🚀 Featured projects
+- **[Project Management SaaS](https://github.com/zsimo99/project-management-saas)**: real-time team workspace with Kanban boards, chat and role-based access (NestJS, Next.js 16, PostgreSQL)
+- **[Recruitly](https://github.com/zsimo99/Recruitly)**: recruitment platform with a job board, drag-and-drop hiring pipeline and interview scheduling (NestJS, Next.js 16, PostgreSQL)
+- **[Griddle](https://github.com/zsimo99/Griddle)**: restaurant website with an AI menu assistant and admin panel (Next.js, Neon, OpenRouter)
+
+## 💼 Experience
+- Full-Stack Engineer @ Sisal (2024–2025)
+- Built a multi-tenant SaaS on Payload CMS @ Tython
+
+## 📫 Contact
+[Upwork](https://www.upwork.com/freelancers/~01207a869afcfb3c81) · [Portfolio](https://zmohamed-portfolio.vercel.app)
